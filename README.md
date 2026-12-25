@@ -100,4 +100,5 @@ The main objective of this project is to transform raw credit card transaction a
 The dashboards help understand financial performance, customer segments, spending behavior and transaction trends, supporting better data-driven decision-making.
 ## Author
 Parth Pate
+---
 **Skills:** Power BI | SQL | PostgreSQL | Data Analytics
