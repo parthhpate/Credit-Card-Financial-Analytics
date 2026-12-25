@@ -16,14 +16,12 @@ The project consists of two dashboard reports:
 ## Dashboard Preview
 ### 1. Credit Card Transaction Report
 This dashboard provides insights into credit card transaction performance and financial metrics.
-![Credit Card Transaction Report](Screenshots/Credit_Card_Transaction_Report.webp)
----
+![Credit Card Transaction Report](Credit_Card_Transaction_Report.png)
 **Key Performance Indicators:**
 - Total Revenue: 57M
 - Total Interest: 8M
 - Transaction Amount: 46M
 - Transaction Count: 667K
----
 **Key Analysis:**
 - Revenue by card category
 - Quarterly revenue and transaction trends
@@ -31,11 +29,10 @@ This dashboard provides insights into credit card transaction performance and fi
 - Revenue by expenditure type
 - Revenue by education level
 - Revenue by customer job category
-- Comparison of Blue, Silver, Gold and Platinum card categories
 ---
 ### 2. Credit Card Customer Report
 This dashboard focuses on customer demographics, income distribution and financial behavior.
-![Credit Card Customer Report](Screenshots/Credit_Card_Customer_Report.webp)
+![Credit Card Customer Report](Credit_Card_Customer_Report.png)
 **Key Performance Indicators:**
 - Total Revenue: 57M
 - Total Interest: 7.98M
